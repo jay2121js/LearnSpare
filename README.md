@@ -148,4 +148,3 @@ From the repository root, run the backend tests and the frontend checks.
 For a quick check across both apps, post a four-star review as an enrolled student. Reload the course, edit it to five stars and reopen the catalog. On a course with just that one reviewer, the score should change to 5.0 and the count should stay at one.
 
 Built by [Jay Soni](https://github.com/jay2121js).
-# LearnSpare
