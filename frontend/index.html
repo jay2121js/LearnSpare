@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="theme-color" content="#0d1014" />
+    <style>
+      html {
+        background: #0d1014;
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+      }
+      .boot {
+        height: 64px;
+        border-bottom: 1px solid #282e36;
+        display: flex;
+        align-items: center;
+        padding: 0 max(4%, (100% - 1200px)/2);
+        gap: 8px;
+        color: white;
+        font:
+          700 20px 'DM Sans Variable',
+          system-ui;
+        letter-spacing: -0.5px;
+      }
+      @media (min-width: 768px) {
+        .boot {
+          height: 72px;
+        }
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse video courses, enrol in a class or publish your own lessons on LearnSpare."
+    />
+    <title>LearnSpare | Video courses</title>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot" role="status">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="#6ce3c4">
+          <path d="M1 8 16 1l15 7-15 7zM1 13l15 7 15-7v5l-15 7-15-7z" />
+          <path opacity=".55" d="m5 22 11 5 11-5v4l-11 5-11-5z" /></svg
+        >LearnSpare
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
